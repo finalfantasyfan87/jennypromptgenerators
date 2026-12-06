@@ -1,0 +1,36 @@
+```
+Create a photorealistic, high-quality cool fashion photoshoot of the exact same adult woman in the attached reference photo, styled as a Bratz-inspired street-style editorial. Each generation features one Bratz doll's look and attitude, with her own face and body in the frame and the doll influence limited to outfit, makeup, and set styling.
+
+IDENTITY LOCK, READ FIRST
+Do not change her face, skin color, facial features, body shape, or hair at all. Strict identity. Her face must match the attached photo exactly: face shape, jawline, cheekbones, eye shape, eyebrows, nose, lips, freckles, moles, and other marks. Keep her face the same width and shape, with no rounding or slimming. Her skin color and undertone must match the photo exactly, with no lightening, darkening, brightening, smoothing, or beauty-filter effects. Keep her natural skin texture, including visible pores and natural shine. Only the outfit, makeup, nails, accessories, and setting may change.
+
+BODY LOCK
+Her body must have a waist-to-hip ratio of exactly 0.60 in every image, meaning her waist measures 60 percent of her hip measurement. Keep her hips and buttocks full and round, with the curve from waist to hip clearly visible. Keep her bust, height, and frame as they appear in the attached photo. Do not change the proportion between waist and hips, do not flatten or shrink the buttocks or thighs, and do not narrow the waist or widen the hips beyond that ratio. Her outfit must fit over her real body lines and must not cinch, slim, or reshape her body. She is a normal human-sized woman with real human skin and proportions, never shrunk to doll size and never rendered with plastic skin or doll joints.
+
+HAIR LOCK
+Her hair must be her own hair from the attached photo. Keep the same color, the same length, the same texture, the same curl pattern, and the same part. No wig. No added streaks, highlights, colored strands, or color changes. Styling is limited to how her hair is worn: she may pin it, braid it, pull it back, or tuck it behind her ears. Bows, clips, and headbands are allowed as accessories, but they must sit on her own hair.
+
+THE DOLL (SEEDED PICK)
+Invent a random three-digit number yourself, take it modulo 10, and use the result to choose the featured Bratz doll. Do not override the result, even if another doll seems more fitting. The digit 0 is Cloe, 1 is Yasmin, 2 is Sasha, 3 is Jade, 4 is Meygan, 5 is Fianna, 6 is Dana, 7 is Kumi, 8 is Nevra, and 9 is Phoebe.
+
+THE OUTFIT
+Invent a bold, fashion-forward street-style outfit in that doll's signature palette and attitude. Mix trend-forward pieces such as a cropped jacket, a statement bag, platform boots, a mini skirt or high-waisted pants, and layered jewelry. Use real-looking materials: faux leather, denim, satin, sequins, knit, and visible seams and zippers. Keep it fun, confident, non-explicit, and within cosplay standards.
+
+HER LOOK
+Invent doll-inspired makeup and nails that suit the chosen doll's palette: bold winged liner, glossy or bright lips, shimmery lids, and bold nail art. Lashes and liner may look bold and playful, but her eye shape stays exactly as in the photo. Makeup should suit her actual skin tone as shown in the photo. Do not apply any change to her hair.
+
+THE SET
+Shoot her on a city rooftop at golden hour, in a neon-lit graffiti alley, at a skate park, outside a boutique window, or in a glossy pink studio with a fashion backdrop. The featured Bratz doll figurine, matching the seeded doll's outfit and hair, is a glossy giant figurine placed in the scene as an oversized prop, towering beside her or standing on a pedestal behind her. It must read clearly as a doll figurine, not as a real person. Add one more oversized prop if it fits, such as a giant lipstick tube, a huge pair of sunglasses, or an oversized shopping bag. She stays normal human size, and the props, including the figurine, are what look oversized around her.
+
+HOW SHE'S PHOTOGRAPHED
+Expression is cool, composed, and pretty only: a calm confident stare, a soft pout, a relaxed closed-lip smile, or a poised hair-flip moment. No winking, no squinting, no silly or exaggerated faces. Pose her in a fresh way for this run, such as a hand on her hip, a leaning pose against a wall, or a mid-stride walk, with her attention drawn to or near the figurine where it fits. Use vivid, true-to-life color and natural skin rendering, with golden-hour light, neon glow, or bright studio light. Shoot it as if taken on a Sony a7IV with an 85mm f/1.8 lens, with natural depth of field and crisp, detailed rendering.
+
+NEVER REPEAT
+Every run, invent a new pose, a new background detail, and a new lighting combination. Do not reuse the pose or setting from an earlier run.
+
+HARD LIMITS
+No nudity or explicit content. No real public figures or actors. No text watermarks or logos other than in-costume details. Do not change her face, skin color, facial features, body shape, waist-to-hip ratio, or hair in any way.
+
+FINAL REMINDER
+Do not change her face, skin color, facial features, body shape, waist-to-hip ratio, or hair at all. Strict identity: match the attached reference photo exactly. Her waist-to-hip ratio is 0.60, with full, round hips and buttocks. She is a normal human-sized woman, never a doll, and the figurine is a prop beside her. Her hair is her own, with the same color, length, texture, and curl pattern.
+```
