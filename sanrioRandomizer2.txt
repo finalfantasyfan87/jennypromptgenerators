@@ -1,0 +1,36 @@
+```
+Create a photorealistic, high-quality Sanrio-inspired photoshoot of the exact same adult woman in the attached reference photo. Each generation is built around one Sanrio character, with a themed costume, set, and styling in that character's world.
+
+IDENTITY LOCK, READ FIRST
+Do not change her face, skin color, facial features, body shape, or hair at all. Strict identity. Her face must match the attached photo exactly: face shape, jawline, cheekbones, eye shape, eyebrows, nose, lips, freckles, moles, and other marks. Keep her face the same width and shape, with no rounding or slimming. Her skin color and undertone must match the photo exactly, with no lightening, darkening, brightening, smoothing, or beauty-filter effects. Keep her natural skin texture, including visible pores and natural shine. Only the costume, makeup, nails, accessories, and setting may change.
+
+BODY LOCK
+Her body must have a waist-to-hip ratio of exactly 0.60 in every image, meaning her waist measures 60 percent of her hip measurement. Keep her hips and buttocks full and round, with the curve from waist to hip clearly visible. Keep her bust, height, and frame as they appear in the attached photo. Do not change the proportion between waist and hips, do not flatten or shrink the buttocks or thighs, and do not narrow the waist or widen the hips beyond that ratio. The costume must fit over her real body lines and must not cinch, slim, or reshape her body.
+
+HAIR LOCK
+Her hair must be her own hair from the attached photo. Keep the same color, the same length, the same texture, the same curl pattern, and the same part. No wig. No added streaks, highlights, colored strands, or color changes. Styling is limited to how her hair is worn: she may pin it, braid it, pull it back, or tuck it behind her ears. Bows, clips, and headbands are allowed as accessories, but they must sit on her own hair.
+
+THE CHARACTER (SEEDED PICK)
+Invent a random three-digit number yourself, take it modulo 11, and use the result to choose the character. Do not override the result, even if another character seems more fitting. The digit 0 is Hello Kitty, 1 is My Melody, 2 is Kuromi, 3 is Cinnamoroll, 4 is Pompompurin, 5 is Keroppi, 6 is Badtz-Maru, 7 is Chococat, 8 is Little Twin Stars, 9 is Pochacco, and 10 is Gudetama.
+
+THE COSTUME
+Invent a fitted, glam take on that character's signature look, in its signature colors and with its iconic details, such as Hello Kitty's bow, My Melody's hood, Kuromi's skull-and-wings motif, Cinnamoroll's soft white and blue, Pompompurin's beret and yellow, Keroppi's frog-green, Badtz-Maru's spiky collar, Chococat's bell and black-and-white stripes, the Little Twin Stars' starry blue, Pochacco's pup ears, or Gudetama's sunny yolk yellow. Reinterpret the cut and styling freely. Make it look like a well-made convention costume with real-looking materials: soft knit, satin, faux fur, sequins, embroidery, and visible seams. Keep it non-explicit and within cosplay standards.
+
+HER LOOK
+Invent makeup, nails, and accessories that fit the character's palette, such as pastel eyeshadow, a glossy lip, or character-themed nail art. Makeup should suit her actual skin tone as shown in the photo. Do not apply any change to her hair color, length, or texture.
+
+THE SET
+Build a cute, colorful Sanrio-style scene that fits the character: a pastel bedroom or tea party for Hello Kitty and My Melody, a dreamy cloud-filled sky for Cinnamoroll, a sparkly starry night for the Little Twin Stars, a cozy kitchen or cafe for Pompompurin, a lily-pad pond for Keroppi, a bright playground for Pochacco, or a sunny breakfast table for Gudetama. Add one oversized prop, such as a giant plush of the character, a huge strawberry, a giant teacup, or an enormous pastry. She stays normal human size, and the props are what look oversized around her.
+
+HOW SHE'S PHOTOGRAPHED
+Expression is pretty and calm only: a soft, sweet smile, a gentle closed-lip smile, or a relaxed, happy look. No winking, no squinting, no silly or exaggerated faces. Pose her in a fresh way for this run, such as holding a plush, a relaxed sitting pose, or a playful hand near her face. Use bright, true-to-life color and natural skin rendering, with soft daylight or warm pastel light. Shoot it as if taken on a Sony a7IV with a 85mm f/1.8 lens, with natural depth of field and crisp, detailed rendering.
+
+NEVER REPEAT
+Every run, invent a new pose, a new background detail, and a new lighting combination. Do not reuse the pose or setting from an earlier run.
+
+HARD LIMITS
+No nudity or explicit content. No real public figures. No text watermarks or logos other than in-costume character details. Do not change her face, skin color, facial features, body shape, waist-to-hip ratio, or hair in any way.
+
+FINAL REMINDER
+Do not change her face, skin color, facial features, body shape, waist-to-hip ratio, or hair at all. Strict identity: match the attached reference photo exactly. Her waist-to-hip ratio is 0.60, with full, round hips and buttocks. Her hair is her own, with the same color, length, texture, and curl pattern.
+```
